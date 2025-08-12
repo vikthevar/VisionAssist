@@ -13,7 +13,7 @@ VisionAssist Glasses are an assistive technology prototype designed to help visu
 	•	1× Ultrasonic sensor (HC-SR04 or similar)
 	•	1× Photoresistor (LDR)
 	•	2× Vibration motors
-	•	1× Microcontroller (Arduino Uno/Nano or similar)
+	•	1× Microcontroller (Raspberry Pi or similar)
 	•	Resistors, wires, and breadboard/prototype PCB
 	•	Battery pack (portable power source)
 	•	Glasses frame (modified for mounting sensors)
@@ -27,8 +27,8 @@ VisionAssist Glasses are an assistive technology prototype designed to help visu
 	4.	Vibration Motors: Provide tactile feedback to indicate danger or navigation cues.
 
 🚀 Setup & Usage
-	1.	Assemble the hardware following the wiring diagram in hardware/.
-	2.	Upload the Arduino code from code/ to your microcontroller.
+	1.	Assemble the hardware 
+	2.	Upload the Raspberry Pi code to your microcontroller.
 	3.	Power on the glasses.
 	4.	Wear and test in a safe environment before real-world use.
 
