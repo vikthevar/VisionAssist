@@ -1,6 +1,6 @@
 VisionAssist Glasses
 
-VisionAssist Glasses are an assistive technology prototype designed to help visually impaired individuals navigate their environment more safely. Using ultrasonic sensors, a photoresistor, and vibration feedback, the glasses detect nearby obstacles and bright light sources, providing real-time, non-visual cues to the wearer.
+VisionAssist Glasses are an assistive technology prototype designed to help visually impaired individuals navigate their environment more safely. Using ultrasonic sensors, a photoresistor, and vibrator motors, the glasses detect nearby obstacles and bright light sources, providing real-time, non-visual cues to the wearer.
 
 📌 Features
 	•	Obstacle Detection: Ultrasonic sensor measures distance to nearby objects.
